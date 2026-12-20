@@ -12,11 +12,11 @@
 
 ### ୨୧ About me
 
-- 🎓 Estudiante de Ingeniería de Software.
-- ⚙️ Interesada en el desarrollo Full Stack y Backend.
-- ☁️ Explorando el mundo de la Inteligencia Artificial.
-- 💻 Creadora de proyectos de diseño y desarrollo web.
-- 🎀 Siempre aprendiendo y construyendo nuevos proyectos.
+-  Estudiante de Ingeniería de Software.
+-  Interesada en el desarrollo Full Stack y Backend.
+-  Explorando el mundo de la Inteligencia Artificial.
+-  Creadora de proyectos de diseño y desarrollo web.
+-  Siempre aprendiendo y construyendo nuevos proyectos.
 
 ### ♡ Tech stack
 
