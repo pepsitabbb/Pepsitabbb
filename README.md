@@ -1,6 +1,6 @@
 
 <h1 align="center">୨୧ Hola, soy Betzy!
-💗 🌷 🦢 ✨ 🪷</h1>
+🦢✨🪷</h1>
 
 <h3 align="center">Estudiante de Ingeniería de Software | Desarrolladora en formación</h3>
 
