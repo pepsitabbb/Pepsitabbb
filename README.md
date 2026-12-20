@@ -58,7 +58,7 @@
 
 <p align="center">
   <a href="https://www.instagram.com/b.tzyb/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-@TU_USUARIO-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/badge/Instagram-b.tzyb-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
 <p align="center">
