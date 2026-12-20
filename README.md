@@ -20,6 +20,7 @@
 
 ### ♡ Tech stack
 
+
 **Lenguajes de programación**
 
 <p>
@@ -34,6 +35,7 @@
 
 ### ୨୧ My projects  
 
+
 | Proyecto | Descripción |
 |---|---|
 | Onda Kreativa | Diseño y desarrollo web para una marca creativa. |
@@ -41,6 +43,7 @@
 | Sistema de Cocina Económica | API REST para la gestión de pedidos. |
 
 ### ♡ GitHub activity
+
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=pepsitabbb&show_icons=true&theme=tokyonight&hide_border=true" />
