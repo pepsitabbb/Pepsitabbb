@@ -1,5 +1,6 @@
 
-<h1 align="center">¡Hola! Soy Betzy 🎀 💗 🌷 🦢 🧸 ✨ 🪷</h1>
+<h1 align="center">୨୧ Hello, I'm Betzy! ♡
+🎀 💗 🌷 🦢 🧸 ✨ 🪷</h1>
 
 <h3 align="center">Estudiante de Ingeniería de Software | Desarrolladora en formación</h3>
 
@@ -10,7 +11,8 @@
 
 ---
 
-### 👩🏻‍💻 Sobre mí
+### ୨୧ About me
+🎓 🎀 💻 ☁️ 🩷
 
 - 🎓 Estudiante de Ingeniería de Software.
 - 💻 Interesada en el desarrollo Full Stack y Backend.
@@ -18,7 +20,8 @@
 - 🎨 Creadora de proyectos de diseño y desarrollo web.
 - 🚀 Siempre aprendiendo y construyendo nuevos proyectos.
 
-### 🛠️ Tecnologías y herramientas
+### ♡ Tech stack
+💻 ⚙️ 🌸 🪄
 
 **Lenguajes de programación**
 
@@ -32,7 +35,8 @@
   <img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet,mysql,git,github,vscode" />
 </p>
 
-### 🚀 Proyectos destacados
+### ୨୧ My projects
+🧁 🎨 💌 🦋
 
 | Proyecto | Descripción |
 |---|---|
@@ -40,8 +44,8 @@
 | CUBEX | Plataforma de comercio electrónico basada en microservicios. |
 | Sistema de Cocina Económica | API REST para la gestión de pedidos. |
 
-### 📊 GitHub Stats
-
+### ♡ GitHub activity
+🌷 ✨ 💗
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=pepsitabbb&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
