@@ -1,16 +1,57 @@
-## Hi there 👋
 
-<!--
-**pepsitabbb/Pepsitabbb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">¡Hola! 👋 Soy Betzy</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Estudiante de Ingeniería de Software | Desarrolladora en formación</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Me apasiona crear soluciones tecnológicas mediante el desarrollo de software,
+  el diseño web y la inteligencia artificial.
+</p>
+
+---
+
+### 👩🏻‍💻 Sobre mí
+
+- 🎓 Estudiante de Ingeniería de Software.
+- 💻 Interesada en el desarrollo Full Stack y Backend.
+- 🤖 Explorando el mundo de la Inteligencia Artificial.
+- 🎨 Creadora de proyectos de diseño y desarrollo web.
+- 🚀 Siempre aprendiendo y construyendo nuevos proyectos.
+
+### 🛠️ Tecnologías y herramientas
+
+**Lenguajes de programación**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cs,html,css" />
+</p>
+
+**Frameworks y herramientas**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet,mysql,git,github,vscode" />
+</p>
+
+### 🚀 Proyectos destacados
+
+| Proyecto | Descripción |
+|---|---|
+| Onda Kreativa | Diseño y desarrollo web para una marca creativa. |
+| CUBEX | Plataforma de comercio electrónico basada en microservicios. |
+| Sistema de Cocina Económica | API REST para la gestión de pedidos. |
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=pepsitabbb&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pepsitabbb&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  ✨ Construyendo, aprendiendo e innovando.
+</p>
