@@ -46,14 +46,18 @@
 
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pepsitabbb&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=pepsitabbb&show_icons=true&hide_border=true&bg_color=1B1722&title_color=F2B8D5&text_color=F8E8F0&icon_color=D8B4F8&ring_color=D8B4F8"
+    height="180"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=pepsitabbb&layout=compact&hide_border=true&bg_color=1B1722&title_color=F2B8D5&text_color=F8E8F0"
+    height="180"
+  />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pepsitabbb&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 
----
+
 ### ୨୧ Let's connect! 💌
 
 <p align="center">
